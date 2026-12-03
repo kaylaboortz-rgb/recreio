@@ -2995,5 +2995,79 @@
     "hours": "9:30 to 15:30",
     "price": 240,
     "pnote": "€240 per 3-day week. No daily rate."
+  },
+  {
+    "n": "Creative Kids Art & Crafts Camp, winter break",
+    "op": "Creative Kids Art Classes",
+    "area": "Sintra",
+    "loc": "Penha Longa Resort",
+    "amin": 3,
+    "amax": 14,
+    "cat": "Arts & creative",
+    "fmt": "Day",
+    "season": "Christmas",
+    "dates": "Winter break 2026: 14 to 18 Dec and 21 to 23 Dec",
+    "hours": "10:00 to 15:00, extended care available",
+    "price": 290,
+    "pnote": "€290 per week or €85 per day. The flyer does not give a separate price for the shorter 21 to 23 Dec week.",
+    "lunch": "Lunch at AROLA restaurant 14 to 18 Dec; packed lunch from AROLA 21 to 23 Dec. The flyer does not say if lunch is in the price.",
+    "transport": "Not stated",
+    "signup": "Book by phone with Carla Slater.",
+    "link": "tel:+351934100493",
+    "yr": "2027",
+    "book": "Week or day",
+    "dayrate": 85,
+    "lang": "Not stated",
+    "weeks": [
+      "2026-12-14"
+    ],
+    "days": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "signupUrl": "tel:+351934100493",
+    "signupVia": "Phone",
+    "signupContact": "Carla Slater 934 100 493",
+    "bring": "",
+    "breaks": [
+      "Christmas"
+    ],
+    "desc": "A Christmas art and crafts camp at Penha Longa Resort, with festive art projects, Christmas crafts and handmade decorations. Children are split into two groups, ages 3 to 6 and 7 to 14."
+  },
+  {
+    "n": "Creative Kids Junior Golf Camp, winter break",
+    "op": "Creative Kids Education Camps",
+    "area": "Sintra",
+    "loc": "Penha Longa Resort",
+    "amin": 6,
+    "amax": 14,
+    "cat": "Golf",
+    "fmt": "Day",
+    "season": "Christmas",
+    "dates": "Winter break 2026: 14 to 18 Dec",
+    "hours": "10:00 to 15:00",
+    "price": 450,
+    "pnote": "€450 per week or €120 per day. Lunch together at Arola Restaurant costs extra. The flyer says ages 6+, with no upper age.",
+    "lunch": "Optional lunch at Arola Restaurant (extra cost)",
+    "transport": "Not stated",
+    "signup": "Book by phone with Patrik Vestlund.",
+    "link": "tel:+351934100493",
+    "yr": "2027",
+    "book": "Week or day",
+    "dayrate": 120,
+    "lang": "Not stated",
+    "weeks": [
+      "2026-12-14"
+    ],
+    "days": [],
+    "signupUrl": "tel:+351934100493",
+    "signupVia": "Phone",
+    "signupContact": "Patrik Vestlund +351 934 100 493",
+    "bring": "",
+    "breaks": [
+      "Christmas"
+    ],
+    "desc": "A junior golf camp at Penha Longa Resort with professional coaches in small groups. Children work on the driving range, putting and short game, get time on the course, and play games and challenges."
   }
 ]

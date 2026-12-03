@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const known=v=>v&&v!=="Not stated";
-const CAT_EMOJI={"Outdoor & nature":"🌲","Multi-sport":"🏅","Ocean & marine":"🐠","Arts & creative":"🎨","Team sports":"🏐","Science & STEM":"🔬","Animals & nature":"🐾","Racket sports":"🎾","Multi-activity":"🎪","Football":"⚽","Surf & water":"🏄","Performing arts":"🎭","Cooking":"🍳","History & museums":"🏛️","Horse riding":"🐴"};
+const CAT_EMOJI={"Outdoor & nature":"🌲","Multi-sport":"🏅","Ocean & marine":"🐠","Arts & creative":"🎨","Team sports":"🏐","Science & STEM":"🔬","Animals & nature":"🐾","Racket sports":"🎾","Multi-activity":"🎪","Football":"⚽","Surf & water":"🏄","Performing arts":"🎭","Cooking":"🍳","History & museums":"🏛️","Horse riding":"🐴","Golf":"⛳"};
 const catEmoji=c=>CAT_EMOJI[c]||"⭐";
 const LANG_CODE={Portuguese:"PT",English:"EN",Spanish:"ES",French:"FR",German:"DE",Italian:"IT"};
 const langShort=l=>known(l)?l.split(/,| and /).map(s=>s.trim()).filter(Boolean).map(s=>LANG_CODE[s]||s).join(" · "):"Unknown";
@@ -145,7 +145,7 @@ function detailsPanel(r){
   else if(bookText(r.book)) facts.push(["Booking style",bookText(r.book)]);
   if(r.signup) facts.push(["How to book",esc(r.signup)]);
   if(r.signupContact) facts.push([known(r.signupVia)?esc(r.signupVia):"Contact",esc(r.signupContact)]);
-  facts.push(["Source",/^mailto:/.test(r.link)?`Camp flyer (no website). <a href="${esc(r.link)}">Email the camp</a>`:`<a href="${esc(r.link)}" target="_blank" rel="noopener">Camp's information page</a>`]);
+  facts.push(["Source",/^tel:/.test(r.link)?`Camp flyer (no website). <a href="${esc(r.link)}">Call to book</a>`:/^mailto:/.test(r.link)?`Camp flyer (no website). <a href="${esc(r.link)}">Email the camp</a>`:`<a href="${esc(r.link)}" target="_blank" rel="noopener">Camp's information page</a>`]);
   return `<dl class="facts big">${facts.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
 }
 function whenCell(r,mode){
