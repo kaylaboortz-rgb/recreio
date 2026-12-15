@@ -3069,5 +3069,50 @@
       "Christmas"
     ],
     "desc": "A junior golf camp at Penha Longa Resort with professional coaches in small groups. Children work on the driving range, putting and short game, get time on the course, and play games and challenges."
+  },
+  {
+    "n": "MFC Horses, winter break",
+    "op": "MFC Horses",
+    "area": "Sintra",
+    "loc": "Quinta da Beloura Horse Centre",
+    "amin": null,
+    "amax": null,
+    "cat": "Horse riding",
+    "fmt": "Day",
+    "season": "Christmas",
+    "dates": "Winter break 2026: 16 to 31 Dec, Monday to Friday (25 Dec is a public holiday)",
+    "hours": "9:00 to 17:00",
+    "price": null,
+    "pnote": "Price not on the flyer. Ask when booking.",
+    "lunch": "Not stated",
+    "transport": "Not stated",
+    "signup": "Contact by phone or email to book. The flyer does not give ages or prices.",
+    "link": "mailto:mfchorses@gmail.com",
+    "yr": "2027",
+    "book": "Not stated",
+    "dayrate": null,
+    "lang": "Not stated",
+    "weeks": [],
+    "days": [
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "signupUrl": "mailto:mfchorses@gmail.com?subject=Campos%20de%20F%C3%A9rias%20Natal%202026",
+    "signupVia": "Phone or email",
+    "signupContact": "+351 961 883 546 · mfchorses@gmail.com · on Facebook and Instagram",
+    "bring": "",
+    "breaks": [
+      "Christmas"
+    ],
+    "desc": "Christmas holiday camp with horses at the Quinta da Beloura Horse Centre, running weekdays from 16 to 31 December. The flyer does not list ages, activities or prices, so ask the camp for details."
   }
 ]
