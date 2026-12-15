@@ -1907,7 +1907,7 @@
     "desc": "The Lisbon Zoo's holiday camp, built around 'learning by exploring'. Children investigate the animal kingdom through hands-on activities and finish as 'Nature Ambassadors'. Programmes are tailored to school age groups."
   },
   {
-    "n": "Escolinha do Figo, Cascais holiday camp",
+    "n": "Escolinha do Figo, winter break",
     "op": "A Escolinha do Figo",
     "area": "Cascais",
     "loc": "Quinta da Marinha Health Club",
@@ -1916,20 +1916,30 @@
     "cat": "Football",
     "fmt": "Day",
     "season": "Christmas",
-    "dates": "Christmas: listed as 17 to 31 Dec, 3 days a week (year not clear); ran 26 to 30 Oct 2026",
+    "dates": "Winter break 2026: 14 to 18, 21 to 23 and 28 to 31 Dec",
     "hours": "09:00 to 16:30",
     "price": 195,
-    "pnote": "Autumn 2026 prices: half day €30, full day €48, week €195; sibling discounts. Coaches speak Portuguese, English and Spanish. No Christmas 2026 dates found (Nov 2026)",
+    "pnote": "Half day €30, full day €48. Packs: 14 to 18 Dec €195; 21 to 23 Dec €135; 28 to 31 Dec €180; 21 to 23 and 28 to 31 Dec €285. Sibling discounts.",
     "lunch": "Bring",
     "transport": "No",
     "signup": "Online form; book at least 72 hours ahead",
     "link": "https://pumpkin.pt/eventos/campo-de-ferias-futebol-cascais/",
-    "yr": "Unconfirmed",
+    "yr": "2027",
     "book": "Week or day",
     "dayrate": 48,
     "lang": "Portuguese, English, Spanish",
-    "weeks": [],
-    "days": [],
+    "weeks": [
+      "2026-12-14"
+    ],
+    "days": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
     "signupUrl": "https://pumpkin.pt/eventos/campo-de-ferias-futebol-cascais/",
     "signupVia": "Online form",
     "signupContact": "",
@@ -2227,10 +2237,10 @@
     "amin": 6,
     "amax": 14,
     "cat": "Multi-sport",
-    "dates": "Christmas 2026: 19 to 23 Dec (exact days not stated)",
+    "dates": "Winter break 2026: listed as Sat 19 to Wed 23 Dec 2026 (which days run is not stated)",
     "hours": "Page gives both 10:00 to 14:00 and 10:00 to 16:00",
     "price": null,
-    "pnote": "€40/day; lunch +€10/day",
+    "pnote": "€40/day; lunch +€10/day; 10% off for Lycée Français students",
     "lunch": "Extra",
     "signup": "Online form; pay by bank transfer",
     "link": "https://pumpkin.pt/eventos/campo-ferias-escalada-lisboa/",
@@ -2342,7 +2352,7 @@
     "cat": "Cooking",
     "dates": "Christmas 2026: 16 to 18 and 21 to 23 Dec",
     "hours": "08:45 to 17:00",
-    "price": null,
+    "price": 240,
     "pnote": "1 day €100, 2 days €180, 3 days €240; 5% sibling discount",
     "lunch": "Included",
     "signup": "Online form; open now",
@@ -2366,7 +2376,13 @@
     "breaks": [
       "Christmas"
     ],
-    "desc": "A six-day cooking course in Oeiras for ages 8 to 16 with Chef Joana Byscaia, who has 16 years of experience teaching children. Kids learn festive recipes, kitchen techniques and confidence in the kitchen."
+    "desc": "A six-day cooking course in Oeiras for ages 8 to 16 with Chef Joana Byscaia, who has 16 years of experience teaching children. Kids learn festive recipes, kitchen techniques and confidence in the kitchen.",
+    "punit": "3 days",
+    "tiers": [
+      100,
+      180,
+      240
+    ]
   },
   {
     "fmt": "Day",
@@ -2495,7 +2511,7 @@
     "amin": 5,
     "amax": 12,
     "cat": "Multi-activity",
-    "dates": "Christmas 2026: 21 to 30 Dec (which days run not stated; year inferred from the booking page)",
+    "dates": "Winter break: Mon 21 to Wed 30 Dec, all three age groups (booking site does not state the year or which days run)",
     "hours": "08:30 to 17:00",
     "price": null,
     "pnote": "Price not shown on the booking page; groups 5 to 7, 7 to 9, 9 to 12",
@@ -2861,7 +2877,9 @@
     "signupVia": "Email or phone",
     "signupContact": "welcome@beehappycare.eu · WhatsApp +351 919 349 504 · Instagram @beehappycare",
     "bring": "",
-    "breaks": [],
+    "breaks": [
+      "Christmas"
+    ],
     "desc": "Two holiday days in Birre for up to 16 children, with arts, cooking, building, science and sports. All activities are in Portuguese as immersion, with some English support if needed. Snack and lunch are included."
   },
   {
@@ -3069,6 +3087,118 @@
       "Christmas"
     ],
     "desc": "A junior golf camp at Penha Longa Resort with professional coaches in small groups. Children work on the driving range, putting and short game, get time on the course, and play games and challenges."
+  },
+  {
+    "n": "Bee Happy, winter break",
+    "op": "Bee Happy",
+    "area": "Cascais",
+    "loc": "Cascais (venue not stated on the website)",
+    "amin": null,
+    "amax": null,
+    "cat": "Multi-activity",
+    "fmt": "Day",
+    "season": "Christmas",
+    "dates": "Winter break 2026: 14 to 18 and 21 to 23 Dec",
+    "hours": "Not stated",
+    "price": null,
+    "pnote": "Price, ages and hours not on the website. Ask when booking.",
+    "lunch": "Not stated",
+    "transport": "Not stated",
+    "signup": "Contact by WhatsApp, email or the contact form on their website.",
+    "link": "https://beehappycare.eu/#childcare",
+    "yr": "2027",
+    "book": "Not stated",
+    "dayrate": null,
+    "lang": "Not stated",
+    "weeks": [
+      "2026-12-14"
+    ],
+    "days": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "signupUrl": "mailto:welcome@beehappycare.eu?subject=Winter%20break%20holiday%20activities",
+    "signupVia": "Email or WhatsApp",
+    "signupContact": "welcome@beehappycare.eu · WhatsApp +351 919 349 504 · Instagram @beehappycare",
+    "bring": "",
+    "breaks": [
+      "Christmas"
+    ],
+    "desc": "Holiday activity days run by Bee Happy in Cascais over the winter break. Their website lists the dates under upcoming activities but gives no further details."
+  },
+  {
+    "n": "Know+ Benfica, winter break",
+    "op": "Know+ Education Center (Associação Os Putos Traquinas)",
+    "area": "Lisbon",
+    "loc": "Praça Professor Santos Andrea 16 A e B, 1500-510 Benfica",
+    "amin": 5,
+    "amax": 15,
+    "cat": "Multi-activity",
+    "fmt": "Day",
+    "season": "Christmas",
+    "dates": "Winter break 2026: 21 to 23 and 28 to 30 Dec (closed 24 and 31 Dec)",
+    "hours": "09:00 to 17:30; extended care to 18:30 for a flat €20",
+    "price": 160,
+    "punit": "6 days",
+    "pnote": "€35 per day or €160 for all 6 days. Registration €35 (renewal €25). Lunch is mandatory at €4/day; snack €2/day optional.",
+    "lunch": "Extra (€4/day, mandatory)",
+    "transport": "To and from activities included; home transport on request",
+    "signup": "Online form. The registration deadline was 7 Dec 2026 and places are subject to confirmation; contact them about late places. Pay by bank transfer.",
+    "link": "https://pumpkin.pt/eventos/campo-ferias-know-more-benfica/",
+    "yr": "2027",
+    "book": "Week or day",
+    "dayrate": 35,
+    "lang": "Portuguese, with English when needed",
+    "weeks": [],
+    "days": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ],
+    "signupUrl": "https://pumpkin.pt/eventos/campo-ferias-know-more-benfica/",
+    "signupVia": "Online form",
+    "signupContact": "WhatsApp +351 910 617 949 · 918 090 888",
+    "bring": "Workshop materials included. No phones or devices during activities.",
+    "breaks": [
+      "Christmas"
+    ],
+    "desc": "A winter break day camp run by a non-profit education centre in Benfica. The programme includes cooking and art workshops, a KidZania visit, a Gulbenkian museum workshop, jiu jitsu, cinema or theatre, giant games and pizza making."
+  },
+  {
+    "n": "Férias Desportivas no Jamor (Escola Nuno Delgado)",
+    "op": "Escola Nuno Delgado",
+    "area": "Oeiras",
+    "loc": "Avenida Pierre de Coubertin, Cruz Quebrada (Jamor)",
+    "amin": 6,
+    "amax": 14,
+    "cat": "Multi-sport",
+    "fmt": "Day",
+    "dates": "Summer 2027: listed as 6 to 31 July 2027; which weeks run is not confirmed",
+    "hours": "09:00 to 18:00 (arrive 09:00 to 09:30, pick up 17:30 to 18:00); extended hours €7/day per extra hour",
+    "price": 230,
+    "pnote": "2026 reference prices: €230 per week, €75 per day, VAT included. 10% sibling or second-week discount (not combined). 2027 prices not yet published.",
+    "lunch": "Included (bring snacks)",
+    "transport": "No",
+    "signup": "Registration not open yet. Leave contact details on the page to be notified. Minimum 13 participants.",
+    "link": "https://pumpkin.pt/eventos/ferias-desportivas-jamor-nuno-delgado/",
+    "yr": "2027",
+    "book": "Week or day",
+    "dayrate": 75,
+    "lang": "Portuguese and English",
+    "weeks": [],
+    "days": [],
+    "signupUrl": "https://pumpkin.pt/eventos/ferias-desportivas-jamor-nuno-delgado/",
+    "signupVia": "Online form",
+    "signupContact": "WhatsApp +351 910 617 949 · 918 090 888",
+    "bring": "Backpack, sports shoes and clothes, change of clothes, beach towel, water bottle, sunscreen, snacks",
+    "breaks": [
+      "Summer"
+    ],
+    "desc": "A sports day camp at the Jamor national sports centre run by the Nuno Delgado judo school. Activities include judo, basketball, football, rugby, athletics, swimming, canoeing, archery, stand-up paddle and beach time."
   },
   {
     "n": "MFC Horses, winter break",
