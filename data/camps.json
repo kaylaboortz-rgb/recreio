@@ -3244,5 +3244,43 @@
       "Christmas"
     ],
     "desc": "Christmas holiday camp with horses at the Quinta da Beloura Horse Centre, running weekdays from 16 to 31 December. The flyer does not list ages, activities or prices, so ask the camp for details."
+  },
+  {
+    "n": "From Collection to Creation, winter break",
+    "op": "Albuquerque Foundation",
+    "area": "Sintra",
+    "loc": "Rua António dos Reis, 189, 2710-302 Sintra",
+    "amin": 6,
+    "amax": 10,
+    "cat": "Arts & creative",
+    "fmt": "Day",
+    "season": "Christmas",
+    "dates": "Winter break 2026: 21 to 23 Dec",
+    "hours": "09:30 to 17:30",
+    "price": 120,
+    "punit": "3 days",
+    "pnote": "€120 with morning and afternoon snacks, or €150 with snacks and lunch. The page does not say if this is per day or for the whole programme; it is shown here as the 3-day price. Maximum 10 children.",
+    "lunch": "Optional (€150 option includes lunch)",
+    "transport": "Not stated",
+    "signup": "Book through the foundation's Tickets page, or by phone or email.",
+    "link": "https://albuquerquefoundation.pt/activities/christmas-holiday-programme-from-collection-to-creation-portuguese-language-session/",
+    "yr": "2027",
+    "book": "Week",
+    "dayrate": null,
+    "lang": "Portuguese",
+    "weeks": [],
+    "days": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "signupUrl": "https://albuquerquefoundation.pt/pt/bilhetes/",
+    "signupVia": "Booking platform",
+    "signupContact": "+351 219 231 370 · info@albuquerquefoundation.pt",
+    "bring": "",
+    "breaks": [
+      "Christmas"
+    ],
+    "desc": "An artist's studio programme at the Albuquerque Foundation in Sintra. Children explore the exhibitions through guided, game-based visits, then try painting, printmaking and sculpting, and finish by presenting their work to families. This is the Portuguese-language session; the page also lists English."
   }
 ]
